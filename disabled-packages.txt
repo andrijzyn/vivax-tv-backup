@@ -1,0 +1,35 @@
+# Google services, store, apps
+com.google.android.gms
+com.google.android.gsf
+com.google.android.gsf.login
+com.android.vending
+com.google.android.youtube.tv
+com.google.android.leanbacklauncher.partnercustomizer
+# Installed streaming apps / TCL browser
+com.megogo.application
+tv.sweet.tvplayer
+com.spotify.tv.android
+com.tcl.browser
+# Zeasn portal / store / Device Portal agent (system uid, remote install)
+com.zeasn.deviceportal.asdprovider.cetus.pub
+com.zeasn.services.general
+cn.zeasn.cultraview.msd358.vstoresubclient.cetus1a.mtk6681
+# Screen mirroring / DLNA / Miracast test
+com.ecloud.eshare.server
+com.ecloud.emedia
+com.mediatek.androidbox
+# Cultraview extras, OTA, factory tests, shop demo
+com.cultraview.osupdate
+com.ctv.autotest.helper
+com.ctv.newfactorytest
+fusion.android.tv.demo
+com.mediatek.TimeMeasurementAgent
+# Old AOSP browser (WebView 66), screensaver
+com.android.browser
+com.android.dreams.basic
+# Old Cultraview home screen (replaced by local.tvmenu)
+cn.cultraview.launcher.technical.open
+# Second keyboard (Gboard), system tracing, calendar provider
+com.google.android.inputmethod.latin
+com.android.traceur
+com.android.providers.calendar
